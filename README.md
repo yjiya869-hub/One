@@ -1,4 +1,4 @@
 # One
 first repo
 <br>
-Auhtor - Jiya
+Auhtor - Jiya Yadav
